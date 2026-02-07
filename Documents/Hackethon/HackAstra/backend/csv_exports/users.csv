@@ -1,0 +1,4 @@
+_id,name,email,role,points,badges,streak,lastActive,createdAt
+"507f1f77bcf86cd799439011","John Mentor","mentor@example.com","mentor","","[]","","""2026-02-07T05:39:50.675Z""","""2026-02-07T05:39:50.675Z"""
+"507f1f77bcf86cd799439012","Jane Student","student@example.com","student","150","[""Early Bird"",""Perfect Score""]","5","""2026-02-07T05:39:50.675Z""","""2026-02-07T05:39:50.675Z"""
+"507f1f77bcf86cd799439013","Alice Student","alice@example.com","student","280","[""Perfect Score"",""Fast Learner""]","10","""2026-02-07T05:39:50.675Z""","""2026-02-07T05:39:50.675Z"""

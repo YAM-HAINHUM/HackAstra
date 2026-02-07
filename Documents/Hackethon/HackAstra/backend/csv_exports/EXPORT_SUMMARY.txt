@@ -1,0 +1,45 @@
+
+DATABASE EXPORT SUMMARY
+=======================
+
+Export Date: 2026-02-07T05:39:50.706Z
+Database: HackAstra (Mock Data)
+
+Collections Exported:
+---------------------
+1. users.csv           - 3 records
+2. courses.csv         - 2 records
+3. lessons.csv         - 3 records
+4. quizzes.csv         - 2 records
+5. progress.csv        - 1 records
+6. recommendations.csv - 1 records
+
+Total Records: 12
+
+Trial Login Credentials:
+------------------------
+Mentor Account:
+  Email: mentor@example.com
+  Password: password123
+  ID: 507f1f77bcf86cd799439011
+
+Student Account 1:
+  Email: student@example.com
+  Password: password123
+  ID: 507f1f77bcf86cd799439012
+
+Student Account 2:
+  Email: alice@example.com
+  Password: password123
+  ID: 507f1f77bcf86cd799439013
+
+Available Courses:
+------------------
+1. JavaScript Fundamentals (ID: 607f1f77bcf86cd799439021)
+   - 3 Lessons
+   - 2 Quizzes
+   
+2. React Mastery (ID: 607f1f77bcf86cd799439022)
+   - Coming soon
+
+CSV files location: C:\Users\Admin\Documents\Hackethon\HackAstra\backend\csv_exports

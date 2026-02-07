@@ -1,0 +1,4 @@
+_id,title,content,course,moduleId,difficulty,order,duration,videoUrl,resources
+"707f1f77bcf86cd799439031","What is JavaScript?","JavaScript is a programming language that enables interactive web pages. It is versatile and runs in browsers.","607f1f77bcf86cd799439021","m1","Easy","1","15","https://example.com/video1","[]"
+"707f1f77bcf86cd799439032","Variables in JavaScript","Variables store data values. Use let, const, and var to declare variables in JavaScript.","607f1f77bcf86cd799439021","m2","Easy","2","20","https://example.com/video2","[]"
+"707f1f77bcf86cd799439033","Arrow Functions","Arrow functions provide concise syntax for writing functions. They are commonly used in modern JavaScript.","607f1f77bcf86cd799439021","m3","Medium","3","25","https://example.com/video3","[]"

@@ -1,0 +1,2 @@
+_id,user,course,recommendedLessons,studyPlan,weakTopics,generatedAt
+"a07f1f77bcf86cd799439061","507f1f77bcf86cd799439012","607f1f77bcf86cd799439021","[{""lesson"":""707f1f77bcf86cd799439032"",""reason"":""Matches your current difficulty level: Medium"",""priority"":3},{""lesson"":""707f1f77bcf86cd799439033"",""reason"":""Next in sequence"",""priority"":2}]","[{""lesson"":""707f1f77bcf86cd799439032"",""scheduledDate"":""2026-02-08T05:39:50.675Z"",""estimatedDuration"":20}]","[]","""2026-02-07T05:39:50.675Z"""
